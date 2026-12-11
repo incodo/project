@@ -67,5 +67,5 @@ Software implementation is not currently a commitment and may be considered in t
 
 ---
 
-**Created by:** Coffeewithoutsugar 
+**Created by:** Coffeewithoutsugar  
 **First Published:** 2026

@@ -1,6 +1,6 @@
 # Product Specification
 
-**Project:** [Project Name]  
+**Project:** Incodo  
 **Version:** 0.1.0  
 **Status:** Draft
 

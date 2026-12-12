@@ -1,74 +1,44 @@
 # Incodo
 
-**An Open, Federated Communication Platform**
+**An open, federated communication platform — in research and design.**
 
-Incodo is an open-source research and architecture project exploring the design of a decentralized communication platform built around an interoperable federated P2P network.
+Incodo explores how independent communities and operators could communicate through an interoperable network, while retaining control of their own infrastructure.
 
-The project aims to create an ecosystem where independent individuals, communities, developers, and organizations can operate their own infrastructure and communicate without depending on a single centralized service.
+> **Current status:** Research and architecture design. This repository contains proposals and working documents; it does not describe a running service or commit to implementation dates.
 
-> **Project Status:** Research & Architecture Design
+## Start here
 
-## Overview
+| If you want to… | Read |
+| --- | --- |
+| Understand the product direction | [Product vision](VISION.md) |
+| Review the proposed user-facing scope | [Product outline](PRODUCT.md) |
+| Understand the system model | [System architecture](ARCHITECTURE.md) |
+| Explore federation topics | [Federation architecture](FEDERATION.md) |
+| See planned research and possible work | [Roadmap](ROADMAP.md) |
+| Propose a technical specification | [RFC process and template](rfcs/README.md) |
+| Understand the documentation license | [Documentation license](LICENSE-DOCUMENTATION.md) |
 
-The project explores the combination of decentralized networking, federation, real-time communication, and distributed resources.
+## Project at a glance
 
-Its architecture is intended to support independently operated Nodes that can communicate, exchange information, and provide services to one another.
+Incodo is a concept for a communication platform that brings together:
 
-## Core Concepts
+- **Federation:** independently operated nodes that can communicate using open protocols.
+- **Communities:** spaces for ongoing conversations, with text and real-time communication as areas of exploration.
+- **User choice:** the ability to choose a service or operate infrastructure independently.
+- **Extensibility:** room for integrations and bots, subject to future design.
 
-- **Federation** — independent Nodes communicating through open protocols.
-- **P2P Networking** — direct connections and distributed network communication.
-- **IPv4 & IPv6** — dual-stack network connectivity.
-- **Communities** — independent communication spaces.
-- **Bots & Applications** — extensible integrations and remote bot hosting.
-- **Voice Communication** — real-time audio and video communication.
-- **Resource Sharing** — voluntary sharing of infrastructure and computing resources.
-- **Open Specifications** — publicly documented protocols and architecture.
+These are areas of exploration, not a feature-complete specification. Protocols, security properties, and implementation choices remain open for research and review.
 
-## Documentation
+## Contributing
 
-| Document | Description |
-|---|---|
-| [PRODUCT.md](PRODUCT.md) | Product overview and functionality |
-| [VISION.md](VISION.md) | Long-term vision and principles |
-| [ARCHITECTURE.md](ARCHITECTURE.md) | High-level system architecture |
-| [ROADMAP.md](ROADMAP.md) | Proposed development roadmap |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution guidelines |
-| [RFCs](rfcs/README.md) | Technical specifications |
+Discussion and review are useful at this stage. When proposing a change, identify the document and the question or decision it addresses. Technical proposals can use the [RFC template](rfcs/TEMPLATE.md); no separate contribution guide has been published yet.
 
-## Project Goals
+## Repository status
 
-The project aims to explore and document:
-
-1. An open federated network architecture.
-2. Independent Node operation and identity.
-3. Interoperability between different implementations.
-4. Distributed communication services.
-5. Extensible application and bot integrations.
-6. Voluntary infrastructure and resource sharing.
-
-## Open Source
-
-The project is intended to be developed as an open-source initiative.
-
-Technical specifications and architectural proposals are intended to be publicly available.
-
-Licensing and governance policies will be defined separately.
-
-## Participation
-
-Developers, network engineers, security researchers, and open-source enthusiasts interested in decentralized networking are welcome to explore the project and participate in its discussions.
-
-## Status
-
-This repository currently focuses on research, architectural design, and technical documentation.
-
-Software implementation is not currently a commitment and may be considered in the future.
+The project is currently focused on research, product definition, and architecture. Software implementation is a possible future direction, not a current commitment. The roadmap is preliminary and does not promise delivery dates.
 
 ---
 
-**Project:** Incodo  
-**Created by:** Coffeewithoutsugar  
-**Contributors:** None  
-**First Published:** 2026  
-**License:** CC BY-SA 4.0
+**Project:** Incodo<br>
+**Maintainer:** Coffeewithoutsugar<br>
+**Documentation license:** [CC BY-SA 4.0](LICENSE-DOCUMENTATION.md)

@@ -1,17 +1,17 @@
-# RFC-XXXX: [RFC Title]
+# RFC-XXXX: [Title]
 
-- **Project:** Incodo  
-- **Version:** 0.1.0  
-- **Status:** Draft  
-- **License:** CC BY-SA 4.0  
-- **Author:** Coffeewithoutsugar  
-- **Contributors:** None  
-- **Created:** YYYY-MM-DD  
-- **Updated:** YYYY-MM-DD  
-- **Category:** [Category]  
-- **Related RFCs:** [RFC-XXXX, RFC-XXXX]
+| Field | Value |
+| --- | --- |
+| Project | Incodo |
+| Status | Draft |
+| License | CC BY-SA 4.0 |
+| Author | [Name] |
+| Created | YYYY-MM-DD |
+| Updated | YYYY-MM-DD |
+| Category | [Category] |
+| Related RFCs | [RFC-XXXX] |
 
----
+> Replace bracketed prompts and update the metadata before submitting a proposal for review.
 
 ## 1. Abstract
 

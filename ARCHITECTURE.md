@@ -1,11 +1,12 @@
-# System Architecture
+# System architecture
 
-**Project:** Incodo  
-**Version:** 0.1.0  
-**Status:** Draft  
-**License:** CC BY-SA 4.0  
-**Author:** Coffeewithoutsugar  
-**Contributors:** None
+| Field | Value |
+| --- | --- |
+| Project | Incodo |
+| Version | 0.1.0 |
+| Status | Preliminary draft |
+| License | CC BY-SA 4.0 |
+| Maintainer | Coffeewithoutsugar |
 
 ## 1. Overview
 

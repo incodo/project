@@ -16,6 +16,4 @@ Under the following terms:
 
 The license does not grant permission to use Incodo trademarks, logos, or other brand assets.
 
-Full license text:
-
-https://creativecommons.org/licenses/by-sa/4.0/legalcode
+Full license text: [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/legalcode).

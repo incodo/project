@@ -1,7 +1,9 @@
-# Project Roadmap
+# Project roadmap
 
-**Project:** Incodo  
-**Status:** Preliminary
+| Field | Value |
+| --- | --- |
+| Project | Incodo |
+| Status | Preliminary |
 
 This roadmap describes the proposed evolution of the project.
 

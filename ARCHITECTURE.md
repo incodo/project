@@ -2,7 +2,10 @@
 
 **Project:** Incodo  
 **Version:** 0.1.0  
-**Status:** Draft
+**Status:** Draft  
+**License:** CC BY-SA 4.0  
+**Author:** Coffeewithoutsugar  
+**Contributors:** None
 
 ## 1. Overview
 

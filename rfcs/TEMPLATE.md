@@ -1,10 +1,14 @@
 # RFC-XXXX: [RFC Title]
 
-- **Status:** Draft
-- **Author:** [Author]
-- **Created:** YYYY-MM-DD
-- **Updated:** YYYY-MM-DD
-- **Category:** [Category]
+- **Project:** Incodo  
+- **Version:** 0.1.0  
+- **Status:** Draft  
+- **License:** CC BY-SA 4.0  
+- **Author:** Coffeewithoutsugar  
+- **Contributors:** None  
+- **Created:** YYYY-MM-DD  
+- **Updated:** YYYY-MM-DD  
+- **Category:** [Category]  
 - **Related RFCs:** [RFC-XXXX, RFC-XXXX]
 
 ---

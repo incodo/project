@@ -67,5 +67,8 @@ Software implementation is not currently a commitment and may be considered in t
 
 ---
 
+**Project:** Incodo  
 **Created by:** Coffeewithoutsugar  
-**First Published:** 2026
+**Contributors:** None  
+**First Published:** 2026  
+**License:** CC BY-SA 4.0

@@ -1,101 +1,94 @@
-# Product Specification
+# Product Vision
 
 **Project:** Incodo  
 **Version:** 0.1.0  
-**Status:** Draft
+**Status:** Draft  
+**License:** CC BY-SA 4.0  
+**Author:** Coffeewithoutsugar  
+**Contributors:** None
+
+---
 
 ## 1. Introduction
 
-[Project Name] is a decentralized communication platform designed around a federated Peer-to-Peer network.
+Incodo — это децентрализованный мессенджер, объединяющий идеи федеративной архитектуры Matrix и возможности общения Discord.
 
-The platform aims to enable independent operators to host their own Nodes, manage communities, provide services, and communicate with other participants across the network.
+От Matrix заимствована концепция федерации: вместо единого центрального сервера сеть состоит из независимых узлов, которые могут взаимодействовать друг с другом.
 
-## 2. Product Objectives
+От Discord заимствована концепция сообществ и общения, ориентированная в том числе на геймеров, включая голосовое общение и обмен контентом.
 
-The primary objectives are:
+Основная идея Incodo — создать современный и доступный мессенджер, в котором пользователи смогут свободно общаться и самостоятельно контролировать свою инфраструктуру.
 
-- Enable communication between independently operated Nodes.
-- Provide decentralized community infrastructure.
-- Support interoperability between different implementations.
-- Enable remote bot hosting and application integrations.
-- Provide real-time communication capabilities.
-- Allow voluntary sharing of infrastructure resources.
+## 2. Problem Statement
 
-## 3. Target Audience
+Существующие решения имеют ряд недостатков, которые ограничивают пользовательский опыт.
 
-The platform is intended for:
+**Matrix / Element**
 
-- Individual users.
-- Gaming communities.
-- Open-source communities.
-- Independent infrastructure operators.
-- Developers and bot creators.
-- Organizations.
-- Researchers interested in distributed systems.
+- Достаточно сложная для обычного пользователя экосистема.
+- Относительно высокий порог входа для новых пользователей.
+- Недостаточная распространённость среди обычных пользователей.
 
-## 4. Core Features
+**Discord**
 
-### 4.1. Nodes
+- Постепенное расширение платных возможностей и ограничений.
+- Зависимость от централизованной инфраструктуры.
+- Ограниченный контроль пользователей над собственной инфраструктурой и данными.
 
-Independent instances operated by individuals or organizations.
+Incodo стремится решить эти проблемы, предоставляя пользователям простой способ общения без необходимости полностью полагаться на единую централизованную платформу.
 
-Each Node manages its own identity, configuration, services, and participation in the federation.
+## 3. Vision
 
-### 4.2. Federation
+Incodo должен стать современным, простым и доступным мессенджером, предоставляющим пользователям широкие возможности общения и взаимодействия.
 
-Communication and interaction between independently operated Nodes.
+Пользователи должны иметь возможность:
 
-### 4.3. Communities
+- Свободно общаться с друзьями и другими пользователями.
+- Использовать голосовое общение и трансляции экрана.
+- Обмениваться контентом и файлами без искусственных ограничений со стороны платформы.
+- Создавать собственные пространства для общения.
+- Пользоваться возможностями мессенджера без обязательной подписки на расширенные функции.
 
-Social spaces containing members, channels, roles, permissions, and integrations.
+Основная философия проекта заключается в том, что пользователи должны иметь возможность самостоятельно выбирать, как использовать мессенджер, без необоснованного ограничения базовых возможностей платформой.
 
-### 4.4. Messaging
+## 4. Core Principles
 
-Direct messages, group conversations, and community channels.
+Основные принципы, определяющие развитие проекта:
 
-### 4.5. Bots and Applications
+- **Decentralization** — отсутствие единой обязательной центральной инфраструктуры.
+- **Federation** — взаимодействие независимых узлов в рамках общей сети.
+- **Privacy** — уважение к конфиденциальности пользователей.
+- **User Ownership** — предоставление пользователям контроля над своими данными и инфраструктурой.
+- **Interoperability** — возможность взаимодействия между независимыми компонентами и системами.
 
-An extensible system allowing developers to create applications and bots that can operate locally or remotely.
+## 5. Target Audience
 
-### 4.6. Voice Communication
+Incodo ориентирован на следующие категории пользователей:
 
-Real-time communication, including voice calls, group rooms, and potentially video and screen sharing.
+- **Геймеры** — пользователи, которым необходимы голосовое общение, трансляции экрана и пространства для совместного общения.
+- **Системные администраторы и технические специалисты** — пользователи, заинтересованные в самостоятельном размещении и управлении узлами.
+- **Обычные пользователи** — люди, которым нужен простой и современный инструмент для повседневного общения.
 
-### 4.7. Resource Sharing
+## 6. Project Goals
 
-An optional mechanism for Nodes to provide resources such as relay capacity, storage, and bot hosting.
+Главная цель Incodo — создать полноценный децентрализованный мессенджер с удобством использования современных централизованных платформ.
 
-## 5. Network Requirements
+Основные направления развития:
 
-The platform is intended to support:
+- Создание федеративной инфраструктуры.
+- Обеспечение взаимодействия между независимыми узлами.
+- Предоставление современных инструментов общения.
+- Поддержка самостоятельного размещения инфраструктуры.
+- Сохранение доступности основных возможностей мессенджера.
 
-- IPv4 connectivity.
-- IPv6 connectivity.
-- Dual-stack environments.
-- Direct peer connections.
-- NAT traversal.
-- Relay-based connectivity.
+## 7. Non-Goals
 
-A public IP address should not be mandatory for every participant.
+Incodo не ставит перед собой задачу повторно изобретать уже существующие и проверенные технологические решения.
 
-## 6. Ownership and Control
+Вместо этого проект предполагает:
 
-Each operator should retain control over:
+- Использование существующих стандартов и протоколов там, где это оправдано.
+- Применение проверенных технологий и подходов.
+- Разработку собственных решений там, где существующие технологии не удовлетворяют требованиям проекта.
 
-- Their Node.
-- Their infrastructure.
-- Their resources.
-- Their participation in federation.
-- Their local policies.
-
-Resource sharing must remain voluntary.
-
-## 7. Product Scope
-
-The initial design focuses on networking, federation, identity, and communication.
-
-Additional services may be introduced through independent specifications and extensions.
-
-## 8. Product Status
-
-This document describes the intended product concept. It does not represent a guarantee that every listed feature will be implemented.
+Цель заключается не в создании всего с нуля, а в объединении существующих технологических возможностей в единую систему, соответствующую видению Incodo.
